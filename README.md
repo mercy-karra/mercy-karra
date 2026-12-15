@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Mercy Karra 👋
 
-<!--
-**mercy-karra/mercy-karra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Data Science student at the University of Roehampton, London (2026–2028)
+🎓 BTech in Computer Science Engineering, Usha Rama College of Engineering and Technology, India (2020–2024)
+💼 Data Analyst Intern at Kriyo, India (Feb–Oct 2024)
+📍 London, UK
 
-Here are some ideas to get you started:
+## Skills
+- Python, Java
+- Spring Boot, MySQL
+- Front-end and back-end development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Studying Data Science and looking for Data Science / IT internship opportunities in London.
